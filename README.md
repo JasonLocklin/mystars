@@ -330,6 +330,7 @@
 
 ## R 
 
+- [JasonLocklin/eqaoetl](https://github.com/JasonLocklin/eqaoetl) - 
 - [jkaupp/tim_hortons](https://github.com/jkaupp/tim_hortons) - Scraping Tim Hortons location data for tidyweek
 - [grousell/alchemeR](https://github.com/grousell/alchemeR) - alchemeR
 - [r-lib/tree-sitter-r](https://github.com/r-lib/tree-sitter-r) - Tree-sitter grammar for R
