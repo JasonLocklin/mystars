@@ -597,6 +597,7 @@
 
 ## others 
 
+- [JasonLocklin/eqaoetl](https://github.com/JasonLocklin/eqaoetl) - 
 - [NsCDE/NsCDE](https://github.com/NsCDE/NsCDE) - Modern and functional CDE desktop based on FVWM
 - [Kungsgeten/yankpad](https://github.com/Kungsgeten/yankpad) - Paste snippets from an org-mode file
 - [rh1tech/frank-386](https://github.com/rh1tech/frank-386) - Tiny386 port to RP2350
