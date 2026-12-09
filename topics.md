@@ -105,6 +105,7 @@
 - [reactjs](#reactjs)
 - [redux](#redux)
 - [rust](#rust)
+- [science](#science)
 - [security](#security)
 - [security-tools](#security-tools)
 - [self-hosted](#self-hosted)
@@ -864,6 +865,10 @@
 - [py2many/py2many](https://github.com/py2many/py2many) - Transpiler of Python to many other languages
 - [ynuwenhof/koblas](https://github.com/ynuwenhof/koblas) - Lightweight SOCKS5 proxy server
 - [nukeop/nuclear](https://github.com/nukeop/nuclear) - Streaming music player that finds free music for you
+
+## science 
+
+- [psychopy/psychopy](https://github.com/psychopy/psychopy) - For running psychology and neuroscience experiments
 
 ## security 
 
