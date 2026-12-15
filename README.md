@@ -331,7 +331,8 @@
 
 ## R 
 
-- [JasonLocklin/eqaoetl](https://github.com/JasonLocklin/eqaoetl) - 
+- [JasonLocklin/OnSchools-site](https://github.com/JasonLocklin/OnSchools-site) - Website providing school achievement and demographic information in Ontario
+- [JasonLocklin/eqaoetl](https://github.com/JasonLocklin/eqaoetl) - Build a tidy dataset from schoolboard-level EQAO data
 - [jkaupp/tim_hortons](https://github.com/jkaupp/tim_hortons) - Scraping Tim Hortons location data for tidyweek
 - [grousell/alchemeR](https://github.com/grousell/alchemeR) - alchemeR
 - [r-lib/tree-sitter-r](https://github.com/r-lib/tree-sitter-r) - Tree-sitter grammar for R
