@@ -88,6 +88,7 @@
 - [nodejs](#nodejs)
 - [obsidian](#obsidian)
 - [obsidian-md](#obsidian-md)
+- [open-data](#open-data)
 - [open-source](#open-source)
 - [openai](#openai)
 - [others](#others)
@@ -592,6 +593,10 @@
 
 - [Feel-ix-343/markdown-oxide](https://github.com/Feel-ix-343/markdown-oxide) - PKM Markdown Language Server
 
+## open-data 
+
+- [JasonLocklin/OnSchools-site](https://github.com/JasonLocklin/OnSchools-site) - Website providing school achievement and demographic information in Ontario
+
 ## open-source 
 
 - [FormBee/FormBee](https://github.com/FormBee/FormBee) - The open-source form backend for data privacy conscious developers.
@@ -604,7 +609,7 @@
 
 ## others 
 
-- [JasonLocklin/eqaoetl](https://github.com/JasonLocklin/eqaoetl) - 
+- [JasonLocklin/eqaoetl](https://github.com/JasonLocklin/eqaoetl) - Build a tidy dataset from schoolboard-level EQAO data
 - [NsCDE/NsCDE](https://github.com/NsCDE/NsCDE) - Modern and functional CDE desktop based on FVWM
 - [Kungsgeten/yankpad](https://github.com/Kungsgeten/yankpad) - Paste snippets from an org-mode file
 - [rh1tech/frank-386](https://github.com/rh1tech/frank-386) - Tiny386 port to RP2350
@@ -824,6 +829,7 @@
 
 ## r 
 
+- [JasonLocklin/OnSchools-site](https://github.com/JasonLocklin/OnSchools-site) - Website providing school achievement and demographic information in Ontario
 - [r-lib/actions](https://github.com/r-lib/actions) - GitHub Actions for the R community
 - [tidyverse/ggplot2](https://github.com/tidyverse/ggplot2) - An implementation of the Grammar of Graphics in R
 - [alexkgold/do4ds](https://github.com/alexkgold/do4ds) - A book on DevOps for Data Scientists with CRC Press.
