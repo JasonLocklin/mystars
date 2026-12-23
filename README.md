@@ -427,6 +427,7 @@
 
 ## TypeScript 
 
+- [silverbulletmd/silverbullet](https://github.com/silverbulletmd/silverbullet) - The malleable knowledge base for you and your team. Powered by Markdown and Lua.
 - [lyallcooper/justif](https://github.com/lyallcooper/justif) - Text justification for perfectionists
 - [alangrainger/immich-public-proxy](https://github.com/alangrainger/immich-public-proxy) - Share your Immich photos and albums in a safe way without exposing your Immich instance to the public.
 - [tale/headplane](https://github.com/tale/headplane) - A feature-complete Web UI for Headscale
