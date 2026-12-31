@@ -13,6 +13,7 @@
 - [Dart](#dart)
 - [Emacs Lisp](#emacs-lisp)
 - [F#](#f#)
+- [Forth](#forth)
 - [Gleam](#gleam)
 - [Go](#go)
 - [HTML](#html)
@@ -120,6 +121,10 @@
 
 - [artempyanykh/marksman](https://github.com/artempyanykh/marksman) - Write Markdown with code assist and intelligence in the comfort of your favourite editor.
 
+## Forth 
+
+- [tabemann/zeptoforth](https://github.com/tabemann/zeptoforth) - A not-so-small Forth for Cortex-M
+
 ## Gleam 
 
 - [gemrest/momoka](https://github.com/gemrest/momoka) - 🏕️ A Gemini-to-Gopher proxy that bridges the smolweb to even more smolweb
@@ -215,6 +220,7 @@
 
 ## Lua 
 
+- [georgik/esp32-lua-example](https://github.com/georgik/esp32-lua-example) - Evaluation repository - Lua for ESP32-C3
 - [azaidrahman/Alchemer-Scripts](https://github.com/azaidrahman/Alchemer-Scripts) - Collection of scripts I made for scripting in Alchemer
 - [jasonchoimtt/koreader-syncthing](https://github.com/jasonchoimtt/koreader-syncthing) - Syncthing plugin for KOReader
 - [koreader/koreader](https://github.com/koreader/koreader) - An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices
