@@ -620,6 +620,8 @@
 
 ## others 
 
+- [georgik/esp32-lua-example](https://github.com/georgik/esp32-lua-example) - Evaluation repository - Lua for ESP32-C3
+- [tabemann/zeptoforth](https://github.com/tabemann/zeptoforth) - A not-so-small Forth for Cortex-M
 - [JasonLocklin/eqaoetl](https://github.com/JasonLocklin/eqaoetl) - Build a tidy dataset from schoolboard-level EQAO data
 - [NsCDE/NsCDE](https://github.com/NsCDE/NsCDE) - Modern and functional CDE desktop based on FVWM
 - [Kungsgeten/yankpad](https://github.com/Kungsgeten/yankpad) - Paste snippets from an org-mode file
