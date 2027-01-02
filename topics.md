@@ -60,6 +60,7 @@
 - [good-first-issue](#good-first-issue)
 - [hacktoberfest](#hacktoberfest)
 - [haskell](#haskell)
+- [home-assistant](#home-assistant)
 - [image-processing](#image-processing)
 - [ios](#ios)
 - [iot](#iot)
@@ -448,6 +449,10 @@
 ## haskell 
 
 - [jgm/pandoc](https://github.com/jgm/pandoc) - Universal markup converter
+
+## home-assistant 
+
+- [jacklandrin/OnlySwitch](https://github.com/jacklandrin/OnlySwitch) - 👑 The all-in-one macOS menu bar companion: customizable controls, system monitor, AI Agent, Shortcuts, widgets, remote control, and more.
 
 ## image-processing 
 
